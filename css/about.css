@@ -1,0 +1,346 @@
+*{
+    margin: auto;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+ .home_nav .content {
+    display: flex;
+    flex-direction: row;
+    padding-top: 10px;
+    background-color: #222831;
+}
+
+ .home_nav .content a {
+    text-decoration: none;
+    margin-left: 100x;
+    font-size: 30px;
+    color: white;
+    
+    
+}
+.home_nav .content ul {
+    
+    display: flex;
+}
+.home_nav .content ul li {
+    list-style: none;
+    padding: 5px;
+    
+}
+.home_nav .content ul li a {
+    text-decoration: none;
+    font-size: 20px;
+    margin-left: 50px;
+    color: white;
+    padding-left: 5px;
+    
+}
+
+.home_nav .content ul .l1 a {
+    color: goldenrod;
+    
+}
+.home_nav .content ul a i {
+    
+    font-size:15px;
+    padding-left:10px;
+    margin-left:10px;
+    color: white;
+    margin-right:10px;
+    
+    
+    
+}
+.home_nav .content ul a i:hover {
+    color: goldenrod;    
+    
+}
+.home_nav .content ul li a:hover {
+    
+    color: goldenrod;
+    
+}
+.home_nav .content .butten {
+    background-color: goldenrod;
+    font-size: 20px;
+    padding-left: 10px;
+    margin-left: 100px;
+    color: white;
+    border-radius:100px;
+    padding: 10px 5px 10px 5px;
+    
+}
+.home_nav .content .butten:hover {
+    
+    background-color:  rgb(77, 62, 26);
+    
+}
+
+.row .continer .content {
+    display: flex;
+    background-color: rgb(34, 40, 49);
+    display: flex;
+
+}
+
+.row .continer .content .img {
+    width: 300px;
+    padding: 20px 0px 20px 100px;
+
+}
+
+.row .continer .content .img img {
+    width: 300px;
+}
+
+.row .continer .content .text {
+    color: white;
+    width: 50%;
+
+}
+
+.row .continer .content .text h5 {
+    color: white;
+    font-size: 35px;
+    padding: 10px 0px;
+}
+
+.row .continer .content .text p {
+    font-size: 20px;
+    padding-bottom: 20px;
+}
+
+.row .continer .content .text p {
+    font-size: 20px;
+    padding-bottom: 20px;
+}
+
+.row .continer .content .text button {
+    background-color: goldenrod;
+    padding: 10px;
+    border-radius: 100px;
+    border: 0px;
+    margin-top: 30px;
+    font-size: 20px;
+
+}
+
+.row .continer .content .text button:hover {
+    background-color: rgb(155, 114, 13);
+
+}
+
+.row .continer .content .text button a {
+    color: white;
+    text-decoration: none;
+
+}
+
+footer {
+    background-color: rgb(34, 40, 49);
+    color: white;
+
+
+}
+
+.footer-con {
+    /* margin-top: 100px; */
+    width: 100%;
+    height: 550px;
+    display: flex;
+    flex-direction: row;
+    /* background-color: rgb(34, 40, 49); */
+}
+
+.footer-con .Contact-Us {
+    width: 33%;
+    justify-content: flex-start;
+}
+
+.footer-con .Contact-Us h2 {
+    color: white;
+    font-size: 30px;
+    padding-left: 100px;
+    padding-bottom: 10px;
+}
+
+.footer-con .Contact-Us ul li {
+    list-style: none;
+    margin-bottom: 15px;
+    padding-left: 50px;
+    margin-top: 20px;
+}
+
+.footer-con .Contact-Us ul li a {
+    text-decoration: none;
+    padding-left: 30px;
+    color: white;
+}
+
+.footer-con .Contact-Us ul li a:hover {
+    color: rgb(206, 188, 24);
+}
+
+.footer-con .feane {
+    width: 33%;
+    justify-content: center;
+}
+
+.footer-con .feane h2 {
+    color: white;
+    font-size: 30px;
+    padding-top: 50px;
+    padding-left: 100px;
+    padding-bottom: 10px;
+}
+
+.footer-con .feane p {
+    color: white;
+    padding-bottom: 10px;
+    line-height: 20px;
+}
+
+.footer-con .feane  .icon-fot {
+    display: flex;
+}
+.footer-con .feane div a i {
+    padding: 7px;
+    color: #eee;
+}
+
+.footer-con .feane div a:hover i {
+    color: rgb(206, 188, 24);
+
+}
+
+.footer-con .Opening-Hours {
+    justify-content: flex-end;
+}
+
+.footer-con .Opening-Hours h2 {
+    color: white;
+    padding-top: 0%;
+    padding-bottom: 43px;
+}
+
+.footer-con .Opening-Hours p {
+    font-size: 20px;
+    color: white;
+    padding-bottom: 5px;
+    padding-left: 50px;
+}
+
+.footer-con .Opening-Hours h5 {
+    font-size: 20px;
+    color: white;
+    padding-left: 40px;
+    padding-top: 10px;
+}
+
+footer .h3 {
+    font-size: 10;
+    text-align: center;
+    color: white;
+    line-height: 40px;
+    opacity: .5;
+
+}
+
+footer .h3 span {
+    opacity: .7;
+
+}
+
+@media screen and (max-width:600px) {
+    /* الناف بار */
+     .home_nav .content ul {
+        width: 100%;
+        flex-direction: column;
+    }
+    /* الشاشة الرابعة  */
+   
+    .row .continer .content{
+        flex-direction: column;
+        width: 100%;
+        margin: auto;
+    }
+    .row .continer .content .img img{
+        width: 50%;
+    }
+   
+    /* بداية الفوتر */
+    footer{
+        height: 200vh;
+        background-color: #222831;
+    }
+    footer .footer-con {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        align-content: center;
+    }
+    footer .footer-con .Contact-Us h2{
+        
+        margin-top: 400px;
+    }
+    footer .footer-con .ft{
+        text-align: center;
+        width: 80%;
+        margin-bottom: 30px;
+    }
+    footer .footer-con .Contact-Us{
+        margin-top: 200px;
+    }
+    footer .h3 {
+        margin-top: 150px;
+    }
+}
+
+
+
+
+@media (min-width :601px)and (max-width:1000px) {
+    /* الناف بار */
+     .home_nav .content ul {
+        width: 100%;
+        flex-direction: column;
+    }
+    /* الشاشة الرابعة  */
+   
+    .continer .content{
+        flex-direction: column;
+        width: 100%;
+        margin: auto;
+    }
+    .row .continer .content .img img{
+        width: 50%;
+    }
+   
+    /* بداية الفوتر */
+    footer{
+        height: 200vh;
+        background-color: #222831;
+    }
+    footer .footer-con {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        align-content: center;
+    }
+    footer .footer-con .Contact-Us h2{
+        
+        margin-top: 400px;
+    }
+    footer .footer-con .ft{
+        text-align: center;
+        width: 80%;
+        margin-bottom: 30px;
+    }
+    footer .footer-con .Contact-Us{
+        margin-top: 200px;
+    }
+    footer .h3 {
+        margin-top: 150px;
+    }
+}

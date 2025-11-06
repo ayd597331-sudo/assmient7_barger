@@ -1,0 +1,964 @@
+* {
+    margin: auto;
+    padding: 0%;
+    box-sizing: border-box;
+}
+/* انواع الخطوط */
+@font-face {
+    font-family: "font";
+    src: url(..//KaushanScript-Regular.ttf);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    font-family: font;
+}
+/* السكشن الاول */
+.home {
+    width: 100%;
+    height: 660px;
+    background-image: url(img/1.jpg);
+    background-size: cover;
+}
+/* الناف */
+.home .home_nav .content {
+    display: flex;
+    flex-direction: row;
+    padding-top: 10px;
+
+}
+
+.home .home_nav .content a {
+    text-decoration: none;
+    margin-left: 100x;
+    font-size: 30px;
+    color: white;
+
+}
+
+.home .home_nav .content ul {
+
+    display: flex;
+}
+
+.home .home_nav .content ul li {
+    list-style: none;
+    padding: 5px;
+
+}
+
+.home .home_nav .content ul li a {
+    text-decoration: none;
+    font-size: 20px;
+    margin-left: 50px;
+    color: white;
+    padding-left: 5px;
+
+}
+
+.home .home_nav .content ul .l1 a {
+    color: goldenrod;
+
+}
+
+.home .home_nav .content ul a i {
+
+    font-size: 15px;
+    padding-left: 10px;
+    margin-left: 10px;
+    color: white;
+    margin-right: 10px;
+
+
+
+}
+
+.home .home_nav .content ul a i:hover {
+    color: goldenrod;
+
+}
+
+.home .home_nav .content ul li a:hover {
+
+    color: goldenrod;
+
+}
+
+.home .home_nav .content .butten {
+    background-color: goldenrod;
+    font-size: 20px;
+    padding-left: 10px;
+    margin-left: 100px;
+    color: white;
+    border-radius: 100px;
+    padding: 10px 5px 10px 5px;
+
+}
+
+.home .home_nav .content .butten:hover {
+
+    background-color: rgb(77, 62, 26);
+
+}
+
+/*  البجرافر الناف */
+.home .phot_1 h3 {
+    font-size: 50px;
+    color: white;
+    padding-left: 50px;
+    padding-bottom: 50px;
+    padding-top: 9%;
+}
+
+.home .phot_1 p {
+    font-size: 20px;
+    opacity: .6;
+    color: white;
+    padding-left: 30px;
+    padding-bottom: 50px;
+}
+
+.home .phot_1 a {
+    font-size: 25px;
+    text-decoration: none;
+    background-color: goldenrod;
+    border-radius: 100px;
+    margin-left: 80px;
+    color: white;
+    padding: 10px 20px;
+
+}
+
+.home .phot_1 a:hover {
+
+    background-color: rgb(77, 62, 26);
+
+}
+
+/* السكشن الثانى*/
+.div2 {
+    display: flex;
+    margin-top: 20px;
+    /* justify-content: space-around; */
+    margin-bottom: 100px;
+
+
+}
+
+.div2 .div1 {
+    display: flex;
+    background-color: darkslategrey;
+    width: 45%;
+    height: 160px;
+
+
+
+}
+
+.div2 .div1 .img img {
+    overflow: hidden;
+    width: 120px;
+    border-radius: 50%;
+    border: 5px solid yellowgreen;
+    margin-right: 0px;
+    margin-top: 10px;
+    transition: transform 1s, 1s;
+    margin-left: -140px;
+
+
+}
+
+.div2 .div1 .img:hover img {
+    transform: scale(1.1);
+
+}
+
+.div2 .div1 .div1-2 {
+
+    margin-left: -150px;
+}
+
+.div2 .div1 .div1-2 p {
+    font-family: font;
+    font-size: 25px;
+    color: white;
+    padding-bottom: 10px;
+
+}
+
+.div2 .div1 .div1-2 h5 {
+    font-size: 25px;
+    color: white;
+    padding-bottom: 30px;
+
+}
+
+.div2 .div1 .div1-2 a {
+    padding: 6px;
+    font-size: 25px;
+    color: white;
+    background-color: goldenrod;
+    text-decoration: none;
+    border-radius: 200px;
+}
+
+.div2 .div1 .div1-2 a:hover {
+    background-color: rgb(77, 62, 26);
+
+}
+
+.div2 .div1 .div1-2 a i {
+    font-size: 20px;
+
+}
+
+/* الصورةالثانية */
+.div2 .div_2 {
+    display: flex;
+    background-color: darkslategrey;
+    width: 45%;
+    height: 160px;
+
+
+
+
+}
+
+.div2 .div_2 .img img {
+    overflow: hidden;
+    width: 120px;
+    border-radius: 50%;
+    border: 5px solid yellowgreen;
+    margin-right: 0px;
+    margin-top: 10px;
+    transition: transform 1s, 2s;
+    margin-left: -140px;
+
+
+}
+
+.div2 .div_2 .img:hover img {
+    transform: scale(1.2);
+
+}
+
+.div2 .div_2 .div2-1 {
+
+    margin-left: -150px;
+}
+
+.div2 .div_2 .div2-1 p {
+    font-family: font;
+    font-size: 25px;
+    color: white;
+    padding-bottom: 10px;
+
+}
+
+.div2 .div_2 .div2-1 h5 {
+    font-size: 25px;
+    color: white;
+    padding-bottom: 30px;
+
+}
+
+.div2 .div_2 .div2-1 a {
+    padding: 6px;
+    font-size: 25px;
+    color: white;
+    background-color: goldenrod;
+    text-decoration: none;
+    border-radius: 200px;
+}
+
+.div2 .div_2 .div2-1 a:hover {
+    background-color: rgb(77, 62, 26);
+
+}
+
+.div2 .div_2 .div2-1 a i {
+    font-size: 20px;
+
+}
+/* السكشن الثالث التسع صور   */
+.photos {
+    margin-left: 5%;
+}
+
+.photos .a h2{
+    font-size: 30px;
+    text-align: center;
+    padding-bottom: 40px;
+    margin-left: -100px;
+
+}
+
+.photos .a a {
+    text-decoration: none;
+    font-size: 25px;
+    color: black;
+    padding-left: 15px;
+}
+
+.photos .a .a1 {
+
+    color: white;
+    background-color: black;
+    border-radius: 100px;
+    padding: 7px 15px;
+    margin-left: 400px;
+}
+
+/* الصورة الاولى */
+.photos .s {
+    width: 90%;
+    margin: 50px auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+
+}
+
+.photos .pho {
+    width: 30%;
+    height: 600PX;
+    background-color: #333;
+    margin-bottom: 30px;
+}
+
+.photos .pho .img {
+    background-color: #eee;
+    border-radius: 12px 12 0 45px;
+    width: 100%;
+    height: 50%;
+    display: flex;
+    overflow: hidden;
+
+}
+
+.photos .pho .img img {
+    transition: transform 1s;
+    width: 50%;
+    border-radius: 50%;
+}
+
+.photos .pho .img:hover img {
+    transform: scale(1.2);
+
+}
+
+.photos .pho .contact{
+    margin-top: 40px;
+    padding: 10px;
+}
+.photos .pho .contact p {
+    color: white;
+    padding-top: 30px;
+    line-height: 30px;
+    padding-left: 10px;
+}
+
+.photos .pho .contact h2 {
+    color: white;
+    font-size: 30px;
+}
+
+.photos .pho .contact .pri {
+    color: white;
+    display: flex;
+    flex-direction: row;
+}
+
+.photos .pho .contact .pri p {
+
+    color: white;
+    font-size: 25px;
+
+}
+
+.photos .pho .contact .pri p a i {
+
+    color: white;
+    font-size: 15px;
+    margin-left: 220px;
+    background-color: goldenrod;
+    border-radius: 50%;
+    padding: 7px;
+
+}
+
+.photos .pho .contact .pri p a i:hover {
+
+    background-color: rgb(155, 114, 13);
+
+}
+
+.div_a {
+    width: 15%;
+    margin-top: 100px;
+    padding: 10px;
+    padding-left: 40px;
+    font-size: 20px;
+    background-color: goldenrod;
+    border-radius: 300px;
+
+}
+
+.div_a a {
+    text-decoration: none;
+    color: white;
+
+}
+
+.div_a:hover {
+    background-color: rgb(155, 114, 13);
+
+}
+/* السكشن الرابع  */
+.row .continer .content {
+    display: flex;
+    background-color: rgb(34, 40, 49);
+    margin-top: 90px;
+    display: flex;
+
+}
+
+.row .continer .content .img {
+    width: 300px;
+    padding: 20px 0px 20px 100px;
+
+}
+
+.row .continer .content .img img {
+    width: 300px;
+
+
+}
+
+.row .continer .content .text {
+    color: white;
+    width: 50%;
+
+}
+
+.row .continer .content .text h5 {
+    color: white;
+    font-size: 35px;
+    padding: 10px 0px;
+}
+
+.row .continer .content .text p {
+    font-size: 20px;
+    padding-bottom: 20px;
+}
+
+.row .continer .content .text p {
+    font-size: 20px;
+    padding-bottom: 20px;
+}
+
+.row .continer .content .text button {
+    background-color: goldenrod;
+    padding: 10px;
+    border-radius: 100px;
+    border: 0px;
+    margin-top: 30px;
+    font-size: 20px;
+
+}
+
+.row .continer .content .text button:hover {
+    background-color: rgb(155, 114, 13);
+
+}
+
+.row .continer .content .text button a {
+    color: white;
+    text-decoration: none;
+
+}
+
+/* السكشن الخامس الفورم */
+.form h1 {
+    font-size: 40px;
+    padding: 10px;
+    padding-left: 70px;
+}
+.form{
+    height: 100vh;
+}
+.form .contact {
+    display: flex;
+}
+    
+.form .contact .fd {
+    width: 45%;
+    height: 300px;
+
+}
+.form .contact .form_1 {
+    margin-left: 0px;
+
+}
+
+.form .contact .form_1 #input {
+    margin-top: 10px;
+    margin-bottom: 25px;
+    width: 90%;
+    height: 40px;
+    margin-left: 50px;
+}
+
+.form .contact .form_1 button {
+    background-color: goldenrod;
+    padding: 5px;
+    border-radius: 100px;
+    border: none;
+    width: 150px;
+    font-size: 20px;
+    margin-top: 20px;
+    margin-left: 50px;
+
+}
+
+.form .contact .form_1 button:hover {
+    background-color: rgb(155, 114, 13);
+
+}
+
+.form .contact .form_1 button a {
+    color: white;
+    text-decoration: none;
+
+}
+
+
+.div-p h3 {
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 30px;
+    margin-top: 60px;
+}
+
+.div-p .content {
+    display: flex;
+
+}
+
+/*  السكشن السادس */
+
+.sec6 {
+    margin-top: 200px;
+    width: 100%;
+    height: 100vh;
+}
+
+.sec6 h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+
+.sec6 .sec6-con {
+    display: flex;
+    width: 90%;
+    margin: auto;
+}
+
+.sec6 .sec6-con .content .con {
+    background-color: #222831;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    width: 95%;
+    height: 150px;
+    padding: 25px;
+    line-height: 24px;
+
+}
+
+.sec6 .sec6-con .content .con h3 {
+    margin-top: 5px;
+    font-size: 25px;
+}
+
+
+.sec6 .sec6-con .content .imgs img {
+    width: 25%;
+    margin-top: 20px;
+    border-radius: 100%;
+    border: #ffbe33 5px solid;
+}
+
+.sec6 .sec6-con .content .imgs {
+    border-radius: 50%;
+    position: relative;
+
+}
+
+.sec6 .sec6-con .content .imgs::before {
+    content: "";
+    width: 20px;
+    height: 20px;
+    background-color: #ffbe33;
+    position: absolute;
+    top: 10%;
+    left: 12%;
+    z-index: -1;
+    transform: rotate(45deg) translateX(-50%);
+
+}
+
+/* السابق و التالي */
+
+.sec6 .as {
+    display: flex;
+    justify-content: center;
+
+}
+
+.sec6 .as div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+    height: 80px;
+    margin: 90px 20px;
+    border-radius: 50%;
+    background-color: rgb(219, 164, 45);
+    font-size: 25px;
+    color: #fff;
+}
+/* السكشن السابع الفوتر */
+
+footer {
+    background-color: rgb(34, 40, 49);
+    color: white;
+
+
+}
+
+.footer-con {
+    margin-top: 100px;
+    width: 100%;
+    height: 550px;
+    display: flex;
+    flex-direction: row;
+}
+
+.footer-con .Contact-Us {
+    width: 33%;
+    justify-content: flex-start;
+}
+
+.footer-con .Contact-Us h2 {
+    color: white;
+    font-size: 30px;
+    padding-left: 100px;
+    padding-bottom: 10px;
+}
+
+.footer-con .Contact-Us ul li {
+    list-style: none;
+    margin-bottom: 15px;
+    padding-left: 50px;
+    margin-top: 20px;
+}
+
+.footer-con .Contact-Us ul li a {
+    text-decoration: none;
+    padding-left: 30px;
+    color: white;
+}
+
+.footer-con .Contact-Us ul li a:hover {
+    color: rgb(206, 188, 24);
+}
+
+.footer-con .feane {
+    width: 33%;
+    justify-content: center;
+}
+
+.footer-con .feane h2 {
+    color: white;
+    font-size: 30px;
+    padding-top: 50px;
+    padding-left: 100px;
+    padding-bottom: 10px;
+}
+
+.footer-con .feane p {
+    color: white;
+    padding-bottom: 10px;
+    line-height: 20px;
+}
+
+.footer-con .feane .icon-fot {
+    display: flex;
+
+}
+
+.footer-con .feane div a i {
+    /* padding: 7px; */
+    color: #eee;
+}
+
+.footer-con .feane div a:hover i {
+    color: rgb(206, 188, 24);
+
+}
+
+.footer-con .Opening-Hours {
+    justify-content: flex-end;
+}
+
+.footer-con .Opening-Hours h2 {
+    color: white;
+    padding-top: 0%;
+    padding-bottom: 43px;
+}
+
+.footer-con .Opening-Hours p {
+    font-size: 20px;
+    color: white;
+    padding-bottom: 5px;
+    padding-left: 50px;
+}
+
+.footer-con .Opening-Hours h5 {
+    font-size: 20px;
+    color: white;
+    padding-left: 40px;
+    padding-top: 10px;
+}
+
+footer .h3 {
+    font-size: 10;
+    text-align: center;
+    color: white;
+    line-height: 40px;
+    opacity: .5;
+
+}
+
+footer .h3 span {
+    opacity: .7;
+
+}
+/* المديا كويريا الشاشة الصغيرة */
+@media screen and (max-width:600px) {
+    /* الناف بار */
+    .home .home_nav .content ul {
+        width: 100%;
+        flex-direction: column;
+    }
+    /* بوكس اشاشة الثانية */
+    .div2 {
+        flex-wrap: wrap;
+    }
+    /* البوكس الاول  */
+    .div2 .div1 {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .home  .phot_1{
+        width: 80%;
+    }
+    /* البوكس الاول  */
+    .div2 .div_2 {
+        width: 100%;
+    }
+    /* قائمة الشاشة الثالثة  */
+    .photos .a p{
+        width:100%;
+        text-align: center;
+
+    }
+
+    .photos .a{
+        width: 100%;
+        text-align: center;
+    }
+    .photos .a .a1{
+        margin: 10px;
+    }
+    /* تقسيم الدفت التسع  */
+    .photos .s .pho{
+        width: 100%;
+    }
+    .photos .div_a{
+        margin-bottom: 30px;
+        width: 200px;
+    }
+    /* الشاشة الرابعة  */
+   
+    .row .continer .content{
+        flex-direction: column;
+        width: 90%;
+        margin: auto;
+    }
+    .row .continer .content .img img{
+        width: 50%;
+    }
+    /* بداية الفورم  */
+    .form{
+        height: 230vh;
+    }
+    .form .contact {
+        flex-direction: column;
+        flex-wrap: wrap;
+
+    } 
+    .form .contact .fd{
+        width: 90%;
+        height: 100vh;
+        /* margin-bottom: 40px; */
+    }
+    /* الشاشة الخامسة  */
+    .sec6{
+height: 300vh;
+    }
+    .sec6 .sec6-con{
+        flex-wrap: wrap;
+    }
+    .sec6 .sec6-con .content{
+        flex-wrap: wrap;
+    }
+    .sec6 .sec6-con .con{
+        width: 100%;
+    }
+    /* بداية الفوتر */
+    footer{
+        height: 300vh;
+        background-color: #222831;
+    }
+    footer .footer-con {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        align-content: center;
+    }
+
+    footer .footer-con .ft{
+        text-align: center;
+        width: 80%;
+        margin-bottom: 30px;
+    }
+    footer .footer-con .Contact-Us{
+        margin-top: 200px;
+    }
+    footer .h3 {
+        margin-top: 150px;
+    }
+}
+/* الشاشة المتوسطة */
+@media (min-width :601px)and (max-width:1000px) {
+    /* الناف بار */
+    .home .home_nav .content ul {
+        width: 100%;
+        flex-direction: column;
+    }
+    .home  .phot_1{
+        width: 80%;
+    }
+    /* بوكس اشاشة الثانية */
+    .div2 {
+        flex-wrap: wrap;
+    }
+    /* البوكس الاول  */
+    .div2 .div1 {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    /* البوكس الاول  */
+    .div2 .div_2 {
+        width: 100%;
+    }
+    /* قائمة الشاشة الثالثة  */
+    .photos .a p{
+        width:100%;
+        text-align: center;
+
+    }
+
+    .photos .a{
+        width: 100%;
+        text-align: center;
+    }
+    .photos .a .a1{
+        margin: 10px;
+    }
+    /* تقسيم الدفت التسع  */
+    .photos .s .pho{
+        width: 49%;
+        height: 650px;
+    }
+    .photos .div_a{
+        margin-bottom: 30px;
+        width: 200px;
+    }
+    /* الشاشة الرابعة  */
+   
+    .row .continer .content{
+        flex-direction: column;
+        width: 90%;
+        margin: auto;
+    }
+    .row .continer .content .img img{
+        width: 50%;
+    }
+    /* بداية الفورم  */
+    .form{
+        height: 230vh;
+    }
+    .form .contact {
+        flex-direction: column;
+        flex-wrap: wrap;
+
+    } 
+    .form .contact .fd{
+        width: 90%;
+        height: 100vh;
+        /* margin-bottom: 40px; */
+    }
+    /* الشاشة الخامسة  */
+    .sec6{
+height: 320vh;
+    }
+    .sec6 .sec6-con{
+        flex-wrap: wrap;
+    }
+    .sec6 .sec6-con .content{
+        flex-wrap: wrap;
+    }
+    .sec6 .sec6-con .con{
+        width: 100%;
+    }
+    /* بداية الفوتر */
+    footer{
+        height: 300vh;
+        background-color: #222831;
+    }
+    footer .footer-con {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        align-content: center;
+    }
+
+    footer .footer-con .ft{
+        text-align: center;
+        width: 80%;
+        margin-bottom: 30px;
+    }
+    footer .footer-con .Contact-Us{
+        margin-top: 200px;
+    }
+    footer .h3 {
+        margin-top: 150px;
+    }
+}
